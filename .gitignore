@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+scan_results.csv
+scan_report.txt
+backup/
+*.log
+.coverage
+htmlcov/
+.pytest_cache/
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
